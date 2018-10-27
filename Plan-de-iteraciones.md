@@ -1,1 +1,1 @@
-![](https://ibb.co/bGPfJA)
+![Plan de iteraciones](https://ibb.co/jWPfJA)
