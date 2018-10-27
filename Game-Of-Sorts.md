@@ -5,6 +5,6 @@ Instituto Tecnológico de Costa Rica.
 
 Integrantes:
 
-Andy Ramírez Fonseca
-Ashley Vásquez Concepción
-Valeria Ortiz León
+* Andy Ramírez Fonseca
+* Ashley Vásquez Concepción
+* Valeria Ortiz León
